@@ -1,0 +1,14 @@
+printWidth: 70
+tabWidth: 4
+
+trailingComma: 'all'
+quoteProps: 'consistent'
+arrowParens: always
+
+singleQuote: true
+bracketSpacing: true
+semi: true
+useTabs: true
+
+experimentalTernaries: false
+experimentalOperatorPosition: end

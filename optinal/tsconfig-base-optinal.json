@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+
+        "allowJs": false,
+        "checkJs": false,
+        
+        "declaration": false, // в либах вместо any - типы
+        "declarationMap": false, // переход в код а не в ...
+
+        // "declarationDir": "folder",
+
+        "resolveJsonModule": true, // json import 
+        "isolatedModules": false, // для сборщиков
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "extends": ["./optinal/tsconfig-base-optinal.json"],
+
+    "compilerOptions": {
+
+        "esModuleInterop": true, 
+
+        "sourceMap": true, // ошибки указывает на ts а не js
+
+        "downlevelIteration": true,
+
+        "forceConsistentCasingInFileNames": true,
+
+        "skipLibCheck": true,
+    }   
+}

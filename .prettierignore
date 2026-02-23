@@ -1,0 +1,7 @@
+node_modules/**/*
+dist/**/*
+declarations/**/*
+
+pnpm-lock.yaml
+package-json
+tsconfig-*.json

@@ -1,0 +1,34 @@
+{
+    "extends": ["./optinal/tsconfig-check-optinal.json"],
+
+    "compilerOptions": {
+
+        //STRICT
+        "alwaysStrict": true,
+        "noImplicitAny": true,
+        "strictNullChecks": true, //null & undefined -не часть других типов
+        "strictFunctionTypes": true,
+        "noImplicitThis": true,
+        "strictBindCallApply":true,
+        "noImplicitOverride": true, //явно override писать
+
+         //LINTERS
+        "noPropertyAccessFromIndexSignature":true, // [''] для не опред полей, не .
+        "noUncheckedIndexedAccess": true,  // T | undefined (не просто T)
+
+        "noImplicitReturns":true,
+        "noFallthroughCasesInSwitch": true,
+
+       // "noUnusedLocals":true,
+        // "noUnusedParameters": true,
+        "suppressExcessPropertyErrors": false, // ругается на лишние поля
+        "allowUnreachableCode": false,
+        "allowUnusedLabels": false,
+
+        "verbatimModuleSyntax": true,
+        "noUncheckedSideEffectImports": true,
+
+        "exactOptionalPropertyTypes": true, 
+
+    }
+}

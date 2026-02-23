@@ -1,0 +1,26 @@
+{
+
+  "extends": [
+    "./tsconfig-checks.json", 
+    "./tsconfig-base.json",
+  ],
+
+  "ts-node": {
+    "transpileOnly": true,
+    "files": true,
+  },
+
+  "include": ["src/main/**/*"],
+
+  "compilerOptions": {
+      
+    "rootDir": "./src/main",
+    "outDir": "./dist",
+
+    "module": "nodenext",
+    "target": "es2022",
+    "moduleResolution": "nodenext",
+
+    "moduleDetection": "auto",
+   }
+}
